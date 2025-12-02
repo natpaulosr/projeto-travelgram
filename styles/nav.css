@@ -1,0 +1,27 @@
+nav {
+    display: flex; /* para que os elementos fiquem um ao lado do outro */
+    justify-content: space-between; /* para colocar espaço entre as caixas dos elementos */
+    align-items: center; /* para alinhar os elementos no eixo main (horizontal) */
+
+    line-height: 0; /* como é 0 tiramos todo espaço eztr em cima e embaixo do elemento */
+    padding-block: 20px; /* vai olhar para o eixo vertical, olhando o espaço em cima e embaixo da caixa */
+}
+
+nav ul {
+    list-style: none; /* para tirar os pontinhos da lista */
+    display: flex; /* para colocar os elementos da ul um ao lado do outro */ 
+    align-items: center;
+    gap: 24px; /* espaços entre os elementos do bloco */
+
+    padding-block: 8px; /* espaço em cima  eembaixo da caixa */
+}
+
+nav ul li:last-child img {    /*li:last-child pq quero pegar o último elemento da lista da lista (último filho do li), que é a  foto da garota.*/
+    
+    width: 40px;
+    height: 40px;
+    object-fit: cover; /* dica para quando a imagem está distorcida. A imagem vai cobrir toda a largura e altura definida acima (tamanho do objeto) */
+    
+    border-radius: 50%; /* para arredondar a borda*, caso precise */
+
+}

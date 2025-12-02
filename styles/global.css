@@ -25,3 +25,23 @@ body {
     color: var(--text-color-secondary);
     background-color: var(--background-color);
 }
+
+a {
+    text-decoration: none; /* tirar o _ do texto */
+    color: inherit; /* a cor vai ser herdada. Por padão o navegador coloca azul por ser link (<a>). O inhert tira a cor do navegador e busca a cor do pai, no caso a do body. */
+}
+
+a:hover {
+    color: var(--brand-color);
+    text-decoration: underline;
+}
+
+.container {
+    padding-inline: 32px; /* colocar espaço no eixo x (nas laterais) */
+    max-width: 1280px; /* se diminuir a visualização os elementos vão aumentando sem parar. Por isso coloca o max-width (largura máxima) */
+    margin-inline: auto; /* quando diminuir a visualização os elementos ficam centralizados */
+}
+
+.bg-surface-color {
+    background-color: var(--surface-color);
+}
