@@ -1,0 +1,12 @@
+footer {
+    display: flex;
+    gap: 24px;
+    padding-block: 24px;
+    font: var(--text-md);
+    color: var(--text-color-secondary);
+}
+
+footer span:nth-child(1) { /* nth-child (contagem que tem dos filhos dentro de uma caixa) (1) refere-se ao primeiro filho dentro da caixa. Neste caso colocando span porque estou definindo quem ele é*/
+    margin-right: auto; /*empurra os outros elementos, com execeção do primeiro filho, para o outro lado*/
+
+}
