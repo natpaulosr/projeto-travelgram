@@ -1,0 +1,12 @@
+main {
+    display: flex;
+    flex-wrap: wrap; /*as imagens passam a ocupar o espaço disponível uma abaixo da outra, mas se diminuir o tamanho da tela as imagens vão se reorganizando. Por isso, temos que fazer ajustes em main img (para configurar cada foto)*/
+    gap: 24px;
+    padding-block: 24px;
+}
+
+main img {
+    width: 286px;
+    height: 286px;
+    object-fit: cover; /* caso a foto não seja um quadrado perfeito, esta função faz a foto cobrir todo o espaço do tamanho da foto determinado acima*/
+}
