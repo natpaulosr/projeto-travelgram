@@ -1,0 +1,43 @@
+header {
+    padding-block: 32px;
+    
+    font: var(--text-md);
+}
+
+header .container {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+#profile {
+    display: flex; /* um elemento do lado do outro */
+    gap: 32px; /*espaço entre os elementos */
+}
+
+#profile > div { /*a primeira div que é filha do profile */
+    max-width: 384px;
+}
+
+#profile h1 {
+    font: var(--text-lg);
+    color: var(--text-color-primary);
+    margin-bottom: 8px;
+}
+
+#info {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column; /*para colocar os elementos um embaixo do outro*/
+    gap: 16px;
+
+    width: 280px; /* tamanho da caixa da info* e no #header .container dá um justify-contente: space-between para dar o espaço entre a caixa do profile e a caixa da info*/
+}
+
+#info li { /*alinhamento entre o ícone e o texto de cada linha da lista */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
